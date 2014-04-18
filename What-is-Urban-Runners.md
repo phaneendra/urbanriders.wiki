@@ -4,6 +4,8 @@ In Clint City, everyone has a place. From the high towers of the Rescue Hospital
 
 Fight your way through Clint City build your crew and recruit members of the legendary Clans of this world, the only way you can survive is to stay fit and healthy. Each character has a unique story for you to experience. Will the Clans be able to set aside their differences and fight the real threat, will Clint City fall into chaos once more? Choose your enemies and your allies wise. Uncover the cities secrets and start your great adventure.
 
+[Getting Started with Urban Runners]()
+
 # Assemble your crew
 
 You start Urban Runners with a limited number of characters, each of them at level 1. As you play the game, you earn cash and experience for your crew and yourself. You can unlock new skills and upgrade existing ones for you crew to make them more powerful. You also gain experience for yourself. As you level up, you’ll encounter more unique crew members which you’ll be able to recruit with the cash you've earned in battles. There is also various shops to buy items for your crew to customize your squad even further.
