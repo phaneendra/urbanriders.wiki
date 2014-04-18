@@ -31,5 +31,7 @@ The player is then given a random discount that can go up the 50% off the normal
 Example:
 
 Character of rating 1 : normal price = 9$, price can range from 5$ to 9$
+
 Character of rating 14 : normal price = 61$, price can range from 31$ to 61$
+
 Character of rating 66 : normal price = 269$, price can range from 135$ to 269$
