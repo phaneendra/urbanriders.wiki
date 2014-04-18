@@ -12,9 +12,9 @@ At the end of the battle, you can assign the battle points you’ve earned to yo
 
 ## Player Level
 
-Next to your characters receiving experience, you also receive experience yourself. You start at level 1, and the maximum level is 50. A higher level unlocks more features like the Various Shop and Regions and the Dojo at level 15. Your level also determines your Rarity Find.
+Next to your characters receiving experience, you also receive experience yourself. You start at level 1, and the maximum level is 50. A higher level unlocks more features various Shops and Regions. Your level also determines your Rarity Find.
 
-# Rarity Find
+## Rarity Find
 
 Rarity Find determines the characters you face when playing against the AI. Each crew member has a specific rarity, indicated by a number. You’ll only face characters in battles with a Rarity equal or lower than your Rarity Find. Besides your level determining your Rarity Find, you can further increase your Rarity Find by increasing your fitness level.
 
