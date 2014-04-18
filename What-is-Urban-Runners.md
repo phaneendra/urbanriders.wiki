@@ -1,18 +1,22 @@
 # Urban Runners
 
-In Clint City, everyone has a place. From the high towers of the Rescue Hospital to the dark corners of the GHEIST labs, the City is crawling with citizens, split up into clans. Urban Runners is set in a world on the verge of chaos. The Council, a central government that was the only authority capable of holding the ninja clans in line, has collapsed. As a result, old grudges between the many clans of Clint City are starting to resurface.
+In Clint City, everyone has a place. From the high towers of the Rescue Hospital to the dark corners of the GHEIST labs, the City is crawling with citizens, split up into clans. Urban Runners is set in a world on the verge of chaos. The Council, a central government that was the only authority capable of holding the various clans in line, has collapsed. As a result, old grudges between the many clans of Clint City are starting to resurface.
 
 Fight your way through Clint City build your crew and recruit members of the legendary Clans of this world, the only way you can survive is to stay fit and healthy. Each character has a unique story for you to experience. Will the Clans be able to set aside their differences and fight the real threat, will Clint City fall into chaos once more? Choose your enemies and your allies wise. Uncover the cities secrets and start your great adventure.
 
 [Getting Started with Urban Runners]()
 
-# Assemble your crew
+# Assemble your Crew
 
-You start Urban Runners with a limited number of characters, each of them at level 1. As you play the game, you earn cash and experience for your crew and yourself. You can unlock new skills and upgrade existing ones for you crew to make them more powerful. You also gain experience for yourself. As you level up, you’ll encounter more unique crew members which you’ll be able to recruit with the cash you've earned in battles. There is also various shops to buy items for your crew to customize your squad even further.
+You start Urban Runners with a limited number of Crew members, each of them at level 1. As you play the game, you earn cash and experience for your crew and yourself. You can unlock new skills and upgrade existing ones for you crew to make them more powerful. You also gain experience for yourself. As you level up, you’ll encounter more unique crew members which you’ll be able to recruit with the cash you've earned in battles. There is also various shops to buy items for your crew to customize your squad even further.
+
+[Learn more about unlocking Crew members]() 
 
 # Take Control
 
 In Urban Runners, you take control over a group of three crew members and battle it out against your opponents. Combat takes place in a turn-based environment where you'll have to beat your opponent by out smarting him with better tactics and strategies. Your opponents include the AI, challenging AI bosses, and other players like yourself
+
+[Learn more about the battle system]()
 
 # Join the Battle!
 
