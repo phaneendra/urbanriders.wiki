@@ -1,8 +1,8 @@
 ## What is Urban Runners
 
-In Clint City, everyone has a place. From the high towers of the Rescue Hospital to the dark corners of the GHEIST labs, the City is crawling with citizens, split up into clans. Urban Runners is set in a world on the verge of chaos. The Council, a central government that was the only authority capable of holding the various clans in line, has collapsed. As a result, old grudges between the many clans of Clint City are starting to resurface.
+In Urban City, everyone has a place. From the high towers of the Rescue Hospital to the dark corners of the GHEIST labs, the City is crawling with citizens, split up into clans. Urban Runners is set in a world on the verge of chaos. The Council, a central government that was the only authority capable of holding the various clans in line, has collapsed. As a result, old grudges between the many clans of Clint City are starting to resurface.
 
-Fight your way through Clint City build your crew and recruit members of the legendary Clans of this world, the only way you can survive is to stay fit and healthy. Each character has a unique story for you to experience. Will the Clans be able to set aside their differences and fight the real threat, will Clint City fall into chaos once more? Choose your enemies and your allies wise. Uncover the cities secrets and start your great adventure.
+Fight your way through Clint City build your crew and recruit members of the legendary Clans of this world, the only way you can survive is to stay fit and healthy. Each character has a unique story for you to experience. Will the Clans be able to set aside their differences and fight the real threat, will Urban City fall into chaos once more? Choose your enemies and your allies wise. Uncover the cities secrets and start your great adventure.
 
 [Getting Started with Urban Runners](https://github.com/phaneendra/urbanrunners/wiki/Getting-Started)
 
